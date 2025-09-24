@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Enhanced Event Calendar</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <h1>📅 Smart Event Calendar</h1>
+  <div class="container">
+
+    <!-- Event Form -->
+    <div class="card">
+      <h2>Add New Event</h2>
+      <input type="text" id="title" placeholder="Event Title">
+      <input type="date" id="date">
+      <input type="time" id="time">
+      <button onclick="addEvent()">➕ Add Event</button>
+    </div>
+
+    <!-- Filter & Search -->
+    <div class="card">
+      <h2>Search / Filter Events</h2>
+      <input type="date" id="filterDate">
+      <button onclick="filterEvents()">📌 Show Events for Date</button>
+      <input type="text" id="searchBox" placeholder="🔍 Search by title..." onkeyup="searchEvents()">
+    </div>
+
+    <!-- Event Display -->
+    <div class="card">
+      <h2>All Events</h2>
+      <div id="events"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
